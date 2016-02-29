@@ -1,5 +1,4 @@
-# AliensGame
-(Name change pending)
+# Ephemera
 
 # Overview
 
