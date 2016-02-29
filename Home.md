@@ -1,5 +1,7 @@
 # Ephemera
 
+Contributing? Read about best practices [here](https://github.com/guberti/AliensGame/wiki/)
+
 # Overview
 
 # Stats
