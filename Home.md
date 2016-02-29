@@ -1,6 +1,6 @@
-# Ephemera
+Contributing? Read about best practices [here](https://github.com/EastsidePreparatorySchool/Ephemera/wiki/Ephemera-GitHub-process-guidelines)
 
-Contributing? Read about best practices [here](https://github.com/guberti/AliensGame/wiki/)
+# Ephemera
 
 # Overview
 
