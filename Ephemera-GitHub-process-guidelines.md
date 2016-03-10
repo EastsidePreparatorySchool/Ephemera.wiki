@@ -20,13 +20,13 @@ Stylistic choices:
 * Indents should be four spaces
 * Write ifs, for loops, while loops, do whiles, and switch statements "hugging." Example below.
 
-### Yes!
+Yes!
 ```
 if (true) {
     // Do stuff
 }
 ```
-### No!
+No!
 ```
 if (true)
 {
