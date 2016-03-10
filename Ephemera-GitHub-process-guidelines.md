@@ -16,6 +16,21 @@ Implementing an idea?
 * It is best not to start new work until you receive notice that it has been merged in.
 * Next sync. You are ready to start your next set of changes (see "Make new branch" above).
 
+Stylistic choices:
+* Indents should be four spaces
+* Write ifs, for loops, while loops, do whiles, and switch statements "hugging." Example below.
+
+### Yes!
+`if (true) {
+    // Do stuff
+}`
+
+### No!
+'if (true)
+{
+    // Do stuff
+}
+
 Thanks!
 
 Your admins
