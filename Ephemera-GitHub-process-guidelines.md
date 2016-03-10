@@ -21,15 +21,18 @@ Stylistic choices:
 * Write ifs, for loops, while loops, do whiles, and switch statements "hugging." Example below.
 
 ### Yes!
-`if (true) {
+```
+if (true) {
     // Do stuff
-}`
-
+}
+```
 ### No!
-'if (true)
+```
+if (true)
 {
     // Do stuff
 }
+```
 
 Thanks!
 
